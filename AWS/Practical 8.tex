@@ -1,0 +1,206 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+
+\definecolor{AWSBlue}{HTML}{3435B5}
+\definecolor{AWSDark}{HTML}{22245F}
+\definecolor{AWSLight}{HTML}{EEF0FF}
+\definecolor{AWSRed}{HTML}{B93B43}
+\definecolor{AWSGray}{HTML}{5F6470}
+\setbeamercolor{normal text}{fg=black,bg=white}
+\setbeamercolor{frametitle}{fg=white,bg=AWSBlue}
+\setbeamercolor{structure}{fg=AWSBlue}
+\setbeamercolor{itemize item}{fg=AWSBlue}
+\setbeamercolor{title}{fg=AWSDark}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\raise0.2ex\hbox{\color{AWSBlue}\small$\blacksquare$}}
+\setbeamertemplate{itemize subitem}{\raise0.2ex\hbox{\color{AWSBlue}\scriptsize$\blacksquare$}}
+
+\setbeamercolor{author in head/foot}{bg=AWSDark}
+\setbeamercolor{date in head/foot}{bg=AWSDark}
+\setbeamertemplate{footline}{
+  \leavevmode\hbox{
+    \begin{beamercolorbox}[wd=.76\paperwidth,ht=2.7ex,dp=1ex,leftskip=.3cm]{author in head/foot}
+      \color{white}\fontsize{6.5}{7}\selectfont PHOTOGRAPH 51: A CONDENSED REVIEW OF WHY ROSALIND FRANKLIN TOOK IT
+    \end{beamercolorbox}
+    \begin{beamercolorbox}[wd=.24\paperwidth,ht=2.7ex,dp=1ex,rightskip=.3cm plus1fil]{date in head/foot}
+      \color{white}\fontsize{6.5}{7}\selectfont PRACTICAL NO. 8 \hfill \insertframenumber/8
+    \end{beamercolorbox}
+  }
+}
+\setbeamertemplate{frametitle}{
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,ht=.58cm,dp=.18cm,leftskip=.32cm]{frametitle}
+    \usebeamerfont{frametitle}\insertframetitle
+  \end{beamercolorbox}
+}
+\setbeamerfont{frametitle}{size=\large}
+
+\newcommand{\sa}{\textit{S.\ aureus}}
+
+\title{PHOTOGRAPH 51: A CONDENSED REVIEW OF WHY ROSALIND FRANKLIN TOOK IT}
+\author{Shrijit Burade} 
+\institute{Symbiosis Institute of Technology, Nagpur}
+\date{October 2026}
+
+\begin{document}
+
+% Slide 1: Title
+{
+\setbeamertemplate{footline}{
+  \leavevmode\hbox{\begin{beamercolorbox}[wd=\paperwidth,ht=2.7ex,dp=1ex,leftskip=.3cm]{author in head/foot}
+  \color{white}\fontsize{6.5}{7}\selectfont FELINE IgG IMMUNOMAGNETIC DETECTION OF \textit{S. AUREUS}\end{beamercolorbox}}
+}
+\begin{frame}[plain]
+  \vspace{.25cm}
+  \begin{beamercolorbox}[wd=.88\paperwidth,sep=.22cm,center]{frametitle}
+    \color{white}\Large PRACTICAL NO. 8
+  \end{beamercolorbox}
+  \vspace{.45cm}
+  \centering
+  {\LARGE\bfseries\color{AWSDark}PHOTOGRAPH 51: A CONDENSED     REVIEW OF WHY ROSALIND FRANKLIN TOOK IT}
+ 
+  \vspace{.35cm}
+  {\normalsize October 2026\par}
+  \vspace{.25cm}
+  \begin{minipage}{.78\textwidth}\small
+  \begin{itemize}
+    \item Topic: Immunomagnetic sandwich immunoassay for \sa
+    \item Presented by: Shrijit Burade
+    \item Institution: Symbiosis Institute of Technology, Nagpur
+    \item Subject: Academic Writing Skills (AWS)
+    \item Academic Year: 2026--27
+  \end{itemize}
+  \end{minipage}
+\end{frame}
+}
+
+\begin{frame}{INTRODUCTION}
+\begin{itemize}
+  \item Foodborne pathogen contamination is a serious threat to public health and causes substantial socioeconomic losses; \sa\ is among the most prevalent causative agents.
+  \item \sa\ produces virulence factors such as heat-stable hemolytic toxins and enterotoxins, causing gastroenteritis, nosocomial infections, sepsis and toxic shock syndrome.
+  \item Traditional immunoassays using mouse or rabbit IgG show poor specificity because protein G--producing \textit{Streptococcus} species interfere.
+  \item Proposed solution: feline IgG on magnetic beads (MBs). Its Fc region binds staphylococcal protein A (SPA) with high affinity but shows negligible affinity for protein G.
+\end{itemize}
+\end{frame}
+
+% Slide 3: Literature review
+\begin{frame}{LITERATURE REVIEW}
+\scriptsize
+\centering
+\renewcommand{\arraystretch}{1.32}
+\begin{tabular}{|p{.25\textwidth}|p{.18\textwidth}|p{.27\textwidth}|p{.22\textwidth}|}
+\hline
+\rowcolor{AWSBlue}
+\color{white}\textbf{Title of paper} & \color{white}\textbf{Methods used} & \color{white}\textbf{Working / key findings} & \color{white}\textbf{Limitations}\\
+\hline
+Foodborne disease outbreaks caused by \textit{B. cereus}, \textit{C. perfringens} and \textit{S. aureus}, United States, 1998--2008 (Bennett et al., 2013) & Analysis of outbreak surveillance data & Shows the burden of \sa\ among bacterial agents of foodborne outbreaks. & Surveillance-based; does not address detection methods.\\
+\hline
+\textit{Staphylococcus aureus} and its food poisoning toxins (Hennekinne et al., 2012) & Review of toxin characterization and outbreak investigation & Describes enterotoxin-mediated food poisoning and outbreak investigation. & Review-level; no immunoassay development.\\
+\hline
+Pathogenicity and virulence of \textit{Staphylococcus aureus} (Cheung et al., 2021) & Review of virulence factors & Summarizes toxins and virulence mechanisms of \sa. & Does not test capture or sensing strategies.\\
+\hline
+\textit{Staphylococcus aureus} infections (Tong et al., 2015) & Clinical and pathophysiological review & Covers epidemiology and clinical manifestations, from skin infections to sepsis. & Clinical focus; not a food-detection study.\\
+\hline
+\end{tabular}
+\vspace{.28cm}
+\textbf{Selected background research relevant to the study --- Table No. 1}
+\end{frame}
+
+% Slide 4a: Methodology architecture
+\begin{frame}{METHODOLOGY --- SENSING ARCHITECTURE}
+\textbf{\large\color{AWSBlue} Dual-recognition sandwich structure}\par\vspace{.2cm}
+\begin{enumerate}
+  \item \textbf{Capture agent}\par Feline IgG is immobilized on carboxyl magnetic beads (MBs) to form immunomagnetic beads (IMBs).\vspace{.12cm}
+  \item \textbf{Selective binding}\par The Fc region of feline IgG binds SPA on the \sa\ surface, but not protein G.\vspace{.12cm}
+  \item \textbf{Detection antibody}\par HRP-conjugated chicken anti-protein A IgY (HRP-IgY) completes the MBs--feline IgG/\sa/HRP-IgY sandwich.\vspace{.12cm}
+  \item \textbf{Signal generation}\par HRP catalyzes oxidation of TMB, producing a colorimetric signal read at 450~nm.\vspace{.12cm}
+  \item \textbf{Quantification}\par The signal enables quantitative detection of \sa.
+\end{enumerate}
+\end{frame}
+
+% Slide 4b: Methodology study approach
+\begin{frame}{METHODOLOGY --- STUDY APPROACH}
+\begin{itemize}
+  \item IMB preparation: carboxyl MBs (1.0~\textmu m) were activated with EDC in MES buffer (pH 5.0), coupled with feline IgG via amide bonds, and blocked with BSA; about 30~\textmu g IgG was immobilized per 1~mg MBs.
+  \item Binding selectivity: ELISA with plates coated with feline IgG, probed with HRP--protein A versus HRP--protein G; absorbance read at 450~nm.
+  \item Bacterial strains: several \sa\ strains tested, along with other Gram-positive and Gram-negative bacteria (e.g.\ \textit{Streptococcus}, \textit{Salmonella}, \textit{Listeria}) as comparators.
+  \item Binding imaging: fluorescence microscopy using tdTomato-CBD--labeled \sa, with two negative controls (no MBs; BSA-modified MBs).
+  \item Optimization: IMB amount and HRP-IgY concentration, judged by the signal-to-background ratio $A/A_0$ at $4.0\times10^{4}$~CFU/mL.
+\end{itemize}
+\end{frame}
+
+% Slide 5: Results
+\begin{frame}{RESULTS}
+\small
+\begin{columns}[T]
+\begin{column}{.58\textwidth}
+\begin{itemize}
+  \item ELISA: strong signal for feline IgG with HRP--protein A, negligible signal with HRP--protein G (statistically significant, $P<0.001$).
+  \item Microscopy: abundant IMBs--\sa\ complexes in the test group; no bead--bacterium adhesion with BSA-modified MBs.
+  \item IMB dosage: $A$ plateaued at 20~\textmu g, $A_0$ kept rising, and $A/A_0$ peaked at 20~\textmu g.
+  \item HRP-IgY: $A$ rose gradually with concentration until antigen-binding sites approached saturation.
+\end{itemize}
+\end{column}
+\begin{column}{.40\textwidth}
+\centering
+\begin{tikzpicture}[x=1.2cm,y=.8cm]
+  \draw[->] (0,0)--(3.2,0); \draw[->] (0,0)--(0,2.4);
+  \fill[AWSBlue] (.5,0) rectangle (1.2,2);
+  \fill[AWSGray] (1.8,0) rectangle (2.5,.2);
+  \node[font=\tiny,align=center] at (.85,-.4) {Protein A};
+  \node[font=\tiny,align=center] at (2.15,-.4) {Protein G};
+  \node[font=\tiny,rotate=90] at (-.25,1.2) {Signal};
+\end{tikzpicture}\par\vspace{.1cm}
+{\scriptsize\color{AWSBlue}Fig. No. 1: Qualitative ELISA trend only; no numerical values are implied.}
+\end{column}
+\end{columns}
+\end{frame}
+
+% Slide 6: Discussion
+\begin{frame}{DISCUSSION}
+\begin{itemize}
+  \item Selective binding to protein A rather than protein G helps remove interference from protein G--producing \textit{Streptococcus}, reducing false positives from cross-reactions.
+  \item Microscopy and negative controls support specific recognition between immobilized feline IgG and SPA on the \sa\ surface.
+  \item Optimal dosage is a trade-off: excess IMBs promote nonspecific HRP-IgY adsorption and raise background, so 20~\textmu g gives high capture efficiency with low background.
+  \item Strength: dual recognition (feline IgG capture plus HRP-IgY detection) and magnetic separation.
+  \item Limitation: the results presented here cover binding and optimization; further validation is needed (e.g.\ in real food samples).
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}{CONCLUSION}
+\large
+\justifying
+Feline IgG binds staphylococcal protein A selectively and shows negligible affinity for protein G.\par\vspace{.28cm}
+Feline IgG--coated magnetic beads captured \sa\ specifically, forming a dual-recognition sandwich with HRP-IgY and a TMB colorimetric readout.\par\vspace{.28cm}
+Assay conditions were optimized, with 20~\textmu g of IMBs giving the best signal-to-background ratio.\par\vspace{.28cm}
+Further studies are needed to validate performance in complex samples.
+\end{frame}
+
+% Slide 8: References
+\begin{frame}{REFERENCES}
+\scriptsize
+\begin{enumerate}
+  \item Bennett, S.D., Walsh, K.A., Gould, L.H. (2013). Foodborne disease outbreaks caused by \emph{Bacillus cereus}, \emph{Clostridium perfringens}, and \emph{Staphylococcus aureus}---United States, 1998--2008. \emph{Clin. Infect. Dis., 57}(3), 425--433.
+  \vspace{.1cm}
+  \item Hennekinne, J.-A., De Buyser, M.-L., Dragacci, S. (2012). \emph{Staphylococcus aureus} and its food poisoning toxins: characterization and outbreak investigation. \emph{FEMS Microbiol. Rev., 36}(4), 815--836.
+  \vspace{.1cm}
+  \item Cheung, G.Y.C., Bae, J.S., Otto, M. (2021). Pathogenicity and virulence of \emph{Staphylococcus aureus}. \emph{Virulence, 12}(1), 547--569.
+  \vspace{.1cm}
+  \item Kong, C., Neoh, H.-M., Nathan, S. (2016). Targeting \emph{Staphylococcus aureus} toxins: a potential form of anti-virulence therapy. \emph{Toxins, 8}(3), 72.
+  \vspace{.1cm}
+  \item Tong, S.Y.C., Davis, J.S., Eichenberger, E., Holland, T.L., Fowler, V.G. (2015). \emph{Staphylococcus aureus} infections: epidemiology, pathophysiology, clinical manifestations, and management. \emph{Clin. Microbiol. Rev., 28}(3), 603--661.
+  \vspace{.1cm}
+  \item Kapingidza, A.B., Kowal, K., Chruszcz, M. (2020). Antigen--antibody complexes. \emph{Subcell. Biochem., 94}, 465--497.
+\end{enumerate}
+\end{frame}
+
+\end{document}          
