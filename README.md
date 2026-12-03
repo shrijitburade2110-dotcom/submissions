@@ -1,11 +1,22 @@
 # College Submissions
 
-This repository is organized by subject:
+A clean, subject-wise archive of practicals, assignments, and coursework.
 
-- [`Tinker/`](Tinker/) — Tinker practicals and related files
-- [`AWS/`](AWS/) — AWS assignments, HTML work, and LaTeX source
-- [`C/`](C/) — C programs and related files
+## Subjects
 
-## Uploading files
+| Folder | Subject | Contents |
+|---|---|---|
+| [Tinker](Tinker/) | Tinker / Arduino and web practicals | Practical files, sketches, and supporting material |
+| [AWS](AWS/) | AWS coursework | LaTeX practical reports and related assignments |
+| [C](C/) | Programming in C | 22 numbered C practical programs |
 
-Open the subject folder, choose **Add file → Upload files**, select your code and any supporting assets, then commit the changes. For an assignment with multiple related files, use a clearly named subfolder (for example `AWS/assignment-01/`).
+## Repository layout
+
+- Each subject has its own folder and README.
+- Practical files are numbered consistently where possible.
+- Supporting assets should be kept next to the practical they belong to.
+- File names in the Tinker and AWS folders are intentionally extension-free, as requested.
+
+## Maintainer
+
+Shrijit Burade
