@@ -1,0 +1,113 @@
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{mathrsfs}
+\usepackage{xcolor}
+\usepackage{textcomp}
+\usepackage{booktabs}
+
+\newcommand{\sa}{\textit{S.\ aureus}}
+
+\raggedbottom
+
+\begin{document}
+
+\title[Article Title]{Reassessing Photograph 51: A Condensed Review
+of Why Rosalind Franklin Took It}
+
+\author[1,2]{\fnm{Shrijit} \sur{Burade}}\email{shrijit.burade.batch2026@sit.ngp.edu.in}
+
+\author[2,3]{\fnm{Aman} \sur{Deulkar}}
+
+\author[1,2]{\fnm{Aayush} \sur{Srivastav}}
+
+\abstract{Traditional immunoassays based on mouse or rabbit immunoglobulin G (IgG) often show poor specificity in the detection of \textit{Staphylococcus aureus} (\sa), mainly because of interference from protein G-producing \textit{Streptococcus} species. This study proposes a sensing platform in which feline IgG immobilized on magnetic beads (MBs) serves as the capture agent: its Fc region binds staphylococcal protein A (SPA) with high affinity but shows negligible affinity for protein G, allowing specific capture of \sa. Horseradish peroxidase (HRP)-conjugated chicken anti-protein A immunoglobulin Y (HRP-IgY) was used as the detection antibody, forming a dual-recognition sandwich structure (MBs-feline IgG/\sa/HRP-IgY). A colorimetric signal was generated through HRP-catalyzed oxidation of 3,3$'$,5,5$'$-tetramethylbenzidine (TMB), enabling quantitative detection of \sa.}
+
+\maketitle
+
+\section{Introduction}\label{sec1}
+Foodborne pathogen contamination is a serious threat to global public health, endangering human well-being and causing substantial socioeconomic losses worldwide. Each year, hundreds of millions of people suffer from illnesses caused by pathogenic bacteria, and \textit{Staphylococcus aureus} (\sa) is among the most prevalent causative agents \cite{bennett2013,hennekinne2012}. As a typical Gram-positive bacterium, \sa\ produces a range of virulence factors, including the heat-stable $\alpha$, $\beta$, $\gamma$, and $\delta$ hemolytic toxins \cite{cheung2021}. These toxins disrupt host cell membranes and can cause local or systemic infections that may be life-threatening in severe cases. Ingestion of food contaminated with \sa\ enterotoxins typically results in acute gastroenteritis, with vomiting, diarrhea, and abdominal pain appearing within hours \cite{kong2016,hennekinne2012}. Moreover, \sa\ is a major cause of nosocomial infections, which range from mild skin and soft tissue infections to life-threatening conditions such as sepsis and toxic shock syndrome \cite{tong2015}. 
+
+\section{Experimentation}\label{sec2}
+\subsection{Materials and reagents}
+Carboxyl magnetic beads (MBs; diameter 1.0~\textmu m; 5\% w/v) were purchased from Vazyme Biotech Co., Ltd. (Nanjing, China). Feline IgG (5.0~mg/mL) and \mbox{N-(3-dimethylaminopropyl)-N$'$-ethylcarbodiimide} hydrochloride (EDC) were acquired from Aladdin Biochemical Technology Co., Ltd. (Shanghai, China). HRP-IgY (1.0~mg/mL) and HRP-conjugated rabbit anti-\sa\ IgG were obtained from Abcam (Cambridge, UK). HRP-conjugated protein A and HRP-conjugated protein G were obtained from SouthernBiotech (AL, USA). Stable soluble 3,3$'$,5,5$'$-tetramethylbenzidine (TMB) substrate, recombinant protein G, and a bicinchoninic acid (BCA) assay kit were procured from Biodragon Immunotechnologies Co., Ltd. (Beijing, China). Rabbit anti-\sa\ IgG was purchased from Bioss (Beijing, China). Streptavidin-fluorescein isothiocyanate (FITC-SA) and sterile dialysis bags with a molecular weight cut-off of 7,000~Da were obtained from BioLegend, Inc. (CA, USA). The tdTomato-cell wall binding domain (CBD) was a gift from Prof.\ Hongping Wei, Wuhan Institute of Virology, Chinese Academy of Sciences. Tryptone and yeast extract were supplied by Oxoid Limited (Basingstoke, UK). Skim milk powder, Tween-20, glycerol, and bovine serum albumin (BSA) were acquired from Solarbio Science \& Technology Co., Ltd. (Beijing, China) and BioFroxx (Einhausen, Germany), respectively.
+
+\subsection{Bacterial strains and culture}
+Standard strains of \sa\ (ATCC 12598), \sa\ (ATCC 29213), \textit{Salmonella typhimurium} (\textit{S.\ typhimurium}, ATCC 14028), and \textit{Listeria monocytogenes} (\textit{L.\ monocytogenes}, ATCC 19115) were obtained from the BeNa Culture Collection (Beijing, China). \sa\ (N315), \sa\ (Cowan I), \textit{Bacillus cereus} (\textit{B.\ cereus}, NC 7401), \textit{Streptococcus agalactiae} (\textit{S.\ agalactiae}), \textit{Streptococcus dysgalactiae} (\textit{S.\ dysgalactiae}), and \textit{Staphylococcus epidermidis} (\textit{S.\ epidermidis}, isolated from a clinical specimen) were kindly provided by Prof.\ Hongping Wei, Wuhan Institute of Virology, Chinese Academy of Sciences. \textit{Shigella dysenteriae} (\textit{Sh.\ dysenteriae}, CMCC 51252) was procured from the Guangdong Microbial Culture Collection Center (Guangdong, China).
+
+\subsection{Preparation of immunomagnetic beads (IMBs)}\label{sec3}
+As depicted in Fig.~1A, carboxyl MBs were first activated with EDC \cite{hermanson2013} and then coupled with feline IgG through the formation of stable amide bonds. Briefly, 1~mg of MBs was separated from the storage buffer using a magnetic separation rack (Goldmag Biotech, China). After two washes with Buffer A (pH 5.0, containing 2-morpholinoethanesulfonic acid, MES) by magnetic separation, the MBs were redispersed in 100~\textmu L of Buffer A. Then, 1~\textmu L of EDC (100~mg/mL) was added with vortexing, and the carboxyl groups were activated in a shaking incubator (28~$^{\circ}$C, 200~r/min) for 30~min in the dark. After activation, the beads were washed twice with Buffer A. Subsequently, 30~\textmu g of feline IgG (1.0~mg/mL) was added to the resuspended MBs in Buffer A, and the mixture was incubated for 2~h to form the MBs-feline IgG conjugate. Next, 10\% BSA in Buffer B was added directly to the coupling solution to block nonspecific binding sites for 3~h. After two further washes with Buffer C (140~mM NaCl, 25~mM Tris, and 0.1\% Tween-20) to remove unbound BSA, the prepared IMBs were resuspended in 1~mL of Buffer D (Buffer C supplemented with 0.1\% BSA) and stored at 4~$^{\circ}$C until use. Approximately 30~\textmu g of feline IgG was successfully immobilized onto 1~mg of MBs, following the protocol detailed in the Supplementary Material. Relevant data are listed in Table~S1.
+
+\subsection{Characterization of feline IgG for \sa\ recognition}\label{subsec2}
+An enzyme-linked immunosorbent assay (ELISA) \cite{tabatabaei2022} was designed to confirm the selective binding of feline IgG to protein A rather than protein G (Fig.~S1). For plate preparation, each well was coated with 100~ng of feline IgG dissolved in 0.05~mol/L carbonate coating buffer (pH 9.6), and the plates were incubated overnight at 4~$^{\circ}$C. The wells were then blocked with 5\% BSA at 37~$^{\circ}$C for 2~h. Two-fold serial dilutions of HRP-conjugated protein A and HRP-conjugated protein G (100~\textmu L per well), with dilution ratios ranging from 1:8000 to 1:32000, were added to the treated wells. The plates were incubated at 37~$^{\circ}$C for 1~h and subsequently washed five times with PBST (0.01~mol/L, pH 7.4) to remove unbound conjugates. Finally, 100~\textmu L of TMB substrate was added to initiate the reaction, and after a 10~min incubation, 100~\textmu L of 2~mol/L sulfuric acid was added to quench it. The absorbance at 450~nm was measured using a Multiskan MK3 microplate reader (Thermo Scientific, MA, USA).
+
+\begin{figure}
+\centering
+\includegraphics[width=0.5\textwidth]{51.png}
+\caption{Image of the ``Photograph 51'' sphere-like pattern.}\label{fig1}
+\end{figure}
+
+\section{Results and discussion}\label{sec4}
+The ELISA results (Fig.~S3) showed a strong absorbance signal when feline IgG interacted with HRP-conjugated protein A, whereas only a negligible signal was detected with HRP-conjugated protein G; the difference between the two groups was statistically significant (***$P<0.001$; Table~S2). These results confirm that feline IgG binds selectively to protein A rather than protein G. This property is important for eliminating interference from protein G-producing \textit{Streptococcus} in traditional immunoassays, thereby avoiding false-positive results caused by nonspecific cross-reactions.
+
+Fluorescence microscopy was used to characterize the binding of IMBs to \sa. Two negative controls were established to validate the specificity of this binding, and all imaging results are shown in Fig.~S4. In the first control, tdTomato-CBD-labeled \sa\ without MBs (Fig.~S4A--C), individual bacterial outlines were clearly visible under bright field, and the red fluorescence of tdTomato-CBD was distributed on the bacterial surface. In the second control, BSA-modified MBs were incubated with fluorescently labeled bacteria, and no overlapping red fluorescence indicative of bead--bacterium adhesion was observed (Fig.~S4D--F). In contrast, imaging of the experimental group (Fig.~2) revealed abundant IMBs--\sa\ complexes. The MBs (1~\textmu m in diameter) and \sa\ cells ($\sim$800~nm in diameter) appeared spherical under bright field (Fig.~2A), and intense red fluorescence from tdTomato-CBD was localized on the \sa\ cell wall (Fig.~2B). These results confirm that IMBs--\sa\ complexes form through specific recognition between the immobilized feline IgG and SPA on the \sa\ surface.
+
+The sensitivity of the immunoassay depends on the concentrations of the immune reagents. Several key assay conditions were therefore optimized to enhance sensitivity and specificity for \sa\ (at $4.0\times10^{4}$~CFU/mL), focusing on the amount of IMBs added and the concentration of HRP-IgY. The results were evaluated using the signal-to-background ratio ($A/A_0$), where $A$ and $A_0$ are the absorbance values at 450~nm for the bacteria-containing solution and the blank solution without target bacteria, respectively.
+
+The influence of IMB addition on detection performance was investigated to identify the optimal dosage (Fig.~3A and B). As the amount of IMBs increased, $A$ rose markedly and reached a plateau at 20~\textmu g, indicating that the capture sites on the IMBs were saturated and that \sa\ in the sample was efficiently captured. Meanwhile, $A_0$ increased continuously with IMB amount, mainly because excess magnetic carriers promoted nonspecific adsorption of HRP-IgY. Consequently, $A/A_0$ peaked at 20~\textmu g and declined thereafter. On this basis, 20~\textmu g was selected as the optimal IMB dosage for subsequent experiments, providing both high capture efficiency and low background interference.
+
+The effect of HRP-IgY concentration on $A$, $A_0$, and $A/A_0$ was then evaluated to further improve sensitivity (Fig.~3C and D). $A$ increased gradually with HRP-IgY concentration and eventually reached a plateau as the antigen-binding sites approached saturation \cite{kapingidza2020}.
+
+\section{Conclusion}\label{sec13}
+
+Conclusions may be used to restate your hypothesis or research question, restate your major findings, explain the relevance and the added value of your work, highlight any limitations of your study, describe future directions for research and recommendations.
+
+In some disciplines use of Discussion or `Conclusion' is interchangeable. It is not mandatory to use both. Please refer to Journal-level guidance for any specific requirements.
+
+\backmatter
+
+\bmhead{Supplementary information}
+
+If your article has accompanying supplementary file/s please state so here.
+
+Authors reporting data from electrophoretic gels and blots should supply the full unprocessed scans for key as part of their Supplementary information. This may be requested by the editorial team/s if it is missing.
+
+Please refer to Journal-level guidance for any specific requirements.
+
+\bmhead{Acknowledgements}
+
+Acknowledgements are not compulsory. Where included they should be brief. Grant or contribution numbers may be acknowledged.
+
+Please refer to Journal-level guidance for any specific requirements.
+
+\begin{thebibliography}{9}
+
+\bibitem{bennett2013}
+Bennett, S.D., Walsh, K.A., Gould, L.H.: Foodborne disease outbreaks caused by \textit{Bacillus cereus}, \textit{Clostridium perfringens}, and \textit{Staphylococcus aureus}---United States, 1998--2008. Clin. Infect. Dis. \textbf{57}(3), 425--433 (2013)
+
+\bibitem{hennekinne2012}
+Hennekinne, J.-A., De Buyser, M.-L., Dragacci, S.: \textit{Staphylococcus aureus} and its food poisoning toxins: characterization and outbreak investigation. FEMS Microbiol. Rev. \textbf{36}(4), 815--836 (2012)
+
+\bibitem{cheung2021}
+Cheung, G.Y.C., Bae, J.S., Otto, M.: Pathogenicity and virulence of \textit{Staphylococcus aureus}. Virulence \textbf{12}(1), 547--569 (2021)
+
+\bibitem{kong2016}
+Kong, C., Neoh, H.-M., Nathan, S.: Targeting \textit{Staphylococcus aureus} toxins: a potential form of anti-virulence therapy. Toxins \textbf{8}(3), 72 (2016)
+
+\bibitem{tong2015}
+Tong, S.Y.C., Davis, J.S., Eichenberger, E., Holland, T.L., Fowler, V.G.: \textit{Staphylococcus aureus} infections: epidemiology, pathophysiology, clinical manifestations, and management. Clin. Microbiol. Rev. \textbf{28}(3), 603--661 (2015)
+
+\bibitem{hermanson2013}
+Hermanson, G.T.: Bioconjugate Techniques, 3rd edn. Academic Press, San Diego (2013)
+
+\bibitem{tabatabaei2022}
+Tabatabaei, M.S., Ahmed, M.: Enzyme-linked immunosorbent assay (ELISA). Methods Mol. Biol. \textbf{2508}, 115--134 (2022)
+
+\bibitem{kapingidza2020}
+Kapingidza, A.B., Kowal, K., Chruszcz, M.: Antigen--antibody complexes. Subcell. Biochem. \textbf{94}, 465--497 (2020)
+
+\end{thebibliography}
+
+\end{document}
