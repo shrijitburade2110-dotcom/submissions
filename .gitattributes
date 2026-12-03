@@ -1,0 +1,4 @@
+# GitHub Linguist language detection for college submissions
+*.tex linguist-language=TeX
+*.html linguist-language=HTML
+*.ino linguist-language=C++
