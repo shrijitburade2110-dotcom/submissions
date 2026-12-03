@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main(void) {
+    int x, y, num;
+
+    printf("lower bound(x): ");
+    scanf("%d", &x);
+    printf("upper bound(y): ");
+    scanf("%d", &y);
+    printf("number to check: ");
+    scanf("%d", &num);
+
+    if (num >= x && num <= y)
+        printf("%d is in between %d and %d", num, x, y);
+    else
+        printf("%d is not in between %d and %d", num, x, y);
+
+    return 0;
+}
