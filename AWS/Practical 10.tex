@@ -1,0 +1,130 @@
+\documentclass{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[R]{Shrijit Burade}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+
+% Title Page
+
+\title{
+\LARGE
+\textbf{Reassessing Photograph 51: A Condensed Review of Why Rosalind Franklin Took It}
+\\[0.5cm]
+\large PRN: 26070521107
+}
+
+\author{Shrijit Burade}
+\date{November 2026}
+
+\maketitle
+
+\thispagestyle{empty}
+
+\newpage
+
+% Table of Contents
+
+\tableofcontents
+
+\newpage
+
+% Introduction
+
+\section{Introduction}
+
+Food contamination by pathogenic bacteria is detrimental to the health of extremely large numbers of people each year and produces considerable economic losses. \textit{Staphylococcus aureus} (\textit{S. aureus}) is one of the most commonly reported reasons \cite{bennett2013,hennekinne2012}. This Gram-positive species produces a variety of virulence factors, including heat-stable hemolytic toxins that break host cell membranes and can cause localized or systemic infection \cite{cheung2021}. Food contaminated with \textit{S. aureus} enterotoxins generally causes abrupt gastroenteritis, with vomiting, diarrhea and abdominal pain occurring within a few hours \cite{kong2016,hennekinne2012}. Moreover, \textit{S. aureus} is a significant source of hospital-acquired infections, such as skin and soft tissue disease, sepsis and toxic shock syndrome \cite{tong2015}. Therefore, it is crucial to have reliable and specific detection methods, and this study looks at one such method described by \cite{source2025}.
+
+% Methods
+
+\section{Methods Reported in the Source Study}
+
+\subsection{Strains and Materials}
+
+The test was constructed using commercially available carboxylated magnetic beads (1.0~\textmu m), feline IgG, the coupling agent EDC, HRP-labeled IgY, HRP-labeled protein A and protein G, TMB substrate, and bovine serum albumin (BSA), according to \cite{source2025}. Multiple \textit{S. aureus} strains, other Gram-positive and Gram-negative species, and two \textit{Streptococcus} species that functioned as specificity controls were among the reference and clinical bacterial strains employed in the investigation.
+
+\subsection{Immunomagnetic Bead Preparation}
+
+After activating the beads using EDC, a common carbodiimide coupling technique \cite{hermanson2013}, the beads reacted with feline IgG to form amide bonds that covalently bound the antibody. After blocking unoccupied binding sites with BSA, the resultant immunomagnetic beads (IMBs) were cleaned and stored at 4~$^{\circ}$C. Approximately 30~\textmu g of feline IgG was the important level to test the EDC in basic carbodiimide coupling and the activation of other compounds.
+
+% Results
+
+\section{Results and Discussion}
+
+The source study first confirmed the binding preference of feline IgG by ELISA: a strong absorbance signal was obtained with HRP-conjugated protein A, whereas the signal with HRP-conjugated protein G was negligible, and the difference was statistically significant ($P < 0.001$) \cite{bennett2013}. This property removes interference from protein G-producing \textit{Streptococcus} and thereby reduces false-positive results.
+
+Binding to bacteria was then examined by fluorescence microscopy with tdTomato-labeled \textit{S. aureus}. No bead--bacterium adhesion was seen in the negative controls (bacteria without beads, and BSA-modified beads), whereas the test group showed many IMB--\textit{S. aureus} complexes with red fluorescence on the bacterial cell wall. This indicates that the complexes form through specific recognition between the immobilized feline IgG and SPA on the cell surface \cite{bennett2013}.
+
+Finally, the assay was optimized at $4.0 \times 10^4$ CFU/mL using the signal-to-background ratio $A/A_0$. The signal $A$ reached a plateau at 20~$\mu$g of IMBs, while the background $A_0$ kept rising because excess beads adsorbed HRP-IgY non-specifically, so $A/A_0$ peaked at 20~$\mu$g. The signal also increased with HRP-IgY concentration until the antigen binding sites approached saturation \cite{bennett2013}.
+
+% Conclusion
+
+\section{Conclusion}
+
+The study demonstrates that substitution of mouse or rabbit IgG by feline IgG as a capture antibody can lead to decreased cross-reactivity with protein G, resulting in improved specificity of \textit{S. aureus} detection \cite{source2025}. A relatively simple quantitative format is based on magnetic capture with an HRP-based colorimetric readout.
+
+Limitations of this review are that it only includes the methods and partial results. Final sensitivity and performance in real food samples are not discussed here and should be checked in the original paper.
+
+% Acknowledgements
+
+\section*{Acknowledgements}
+
+This review is based entirely on the work reported in \cite{source2025}; all experimental methods and data belong to the original authors.
+
+% References
+
+\begin{thebibliography}{9}
+
+\bibitem{bennett2013}
+Bennett, S.D., Walsh, K.A., Gould, L.H.:
+Foodborne disease outbreaks caused by \textit{Bacillus cereus},
+\textit{Clostridium perfringens}, and \textit{Staphylococcus aureus}---United States, 1998--2008.
+Clin. Infect. Dis. \textbf{57}(3), 425--433 (2013).
+
+\bibitem{hennekinne2012}
+Hennekinne, J.-A., De Buyser, M.-L., Dragacci, S.:
+\textit{Staphylococcus aureus} and its food poisoning toxins: characterization and outbreak investigation.
+FEMS Microbiol. Rev. \textbf{36}(4), 815--836 (2012).
+
+\bibitem{cheung2021}
+Cheung, G.Y.C., Bae, J.S., Otto, M.:
+Pathogenicity and virulence of \textit{Staphylococcus aureus}.
+Virulence \textbf{12}(1), 547--569 (2021).
+
+\bibitem{kong2016}
+Kong, C., Neoh, H.-M., Nathan, S.:
+Targeting \textit{Staphylococcus aureus} toxins: a potential form of anti-virulence therapy.
+Toxins \textbf{8}(3), 72 (2016).
+
+\bibitem{tong2015}
+Tong, S.Y.C., Davis, J.S., Eichenberger, E., Holland, T.L., Fowler, V.G.:
+\textit{Staphylococcus aureus} infections: epidemiology, pathophysiology, clinical manifestations, and management.
+Clin. Microbiol. Rev. \textbf{28}(3), 603--661 (2015).
+
+\bibitem{hermanson2013}
+Hermanson, G.T.:
+Bioconjugate Techniques, 3rd edn.
+Academic Press, San Diego (2013).
+
+\bibitem{tabatabaei2022}
+Tabatabaei, M.S., Ahmed, M.:
+Enzyme-linked immunosorbent assay (ELISA).
+Methods Mol. Biol. \textbf{2508}, 115--134 (2022).
+
+\bibitem{kapingidza2020}
+Kapingidza, A.B., Kowal, K., Chruszcz, M.:
+Antigen--antibody complexes.
+Subcell. Biochem. \textbf{94}, 465--497 (2020).
+
+\end{thebibliography}
+
+\end{document}
