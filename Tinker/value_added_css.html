@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Shrijit Burade, B.Tech student at SIT Nagpur: about, skills, gallery and contact.">
+<title>Shrijit Burade | Portfolio</title>
+<style>
+/* Shrijit Burade Portfolio – single-file stylesheet */
+:root{
+  --ink:#0e1a2b; --ink2:#1c2b44; --blue:#2f5bea; --mint:#19b5a0;
+  --paper:#f4f7fb; --card:#fff; --line:#d9e1ee; --muted:#51607a;
+  --r:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.65 "Segoe UI",system-ui,Arial,sans-serif;background:var(--paper);color:var(--ink)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+
+/* Navigation */
+.nav{position:sticky;top:0;z-index:10;background:var(--ink);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 6%}
+.logo{font:700 1.4rem Georgia,serif;color:#fff;text-decoration:none}
+.logo span{color:var(--mint)}
+.nav ul{display:flex;gap:6px;list-style:none}
+.nav ul a{color:#cfd8e8;text-decoration:none;padding:8px 14px;border-radius:8px}
+.nav ul a:hover{background:var(--ink2);color:#fff}
+.nav ul a.active{background:var(--blue);color:#fff}
+#menu,.burger{display:none}
+
+/* Hero with chessboard motif */
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding:70px 6%;background:linear-gradient(135deg,var(--ink),var(--ink2));color:#fff}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:12px}
+.hero h3{color:var(--mint);font-weight:400;font-size:1.2rem;margin-bottom:16px}
+.hero p{color:#cfd8e8;max-width:56ch;margin-bottom:24px}
+.board{aspect-ratio:1;max-width:340px;justify-self:center;width:100%;border-radius:var(--r);
+  background:repeating-conic-gradient(#e8eefc 0 25%,var(--blue) 0 50%) 0 0/25% 25%;
+  box-shadow:0 0 0 8px var(--ink2),0 0 0 9px var(--mint);display:grid;place-items:center;font-size:clamp(4rem,10vw,6rem)}
+.page-title{padding:50px 6% 30px;background:linear-gradient(135deg,var(--ink),var(--ink2));color:#fff}
+.page-title h2{font-size:2.3rem}
+.page-title p{color:#cfd8e8;margin-top:6px}
+
+/* Layout */
+.content{padding:10px 6% 60px}
+.content section{padding:40px 0}
+.content section>h2,.content section>h3.sec{font-size:1.7rem;margin-bottom:8px}
+.lead{color:var(--muted);margin-bottom:24px;max-width:70ch}
+.btn{display:inline-block;background:var(--mint);color:var(--ink);font-weight:700;padding:12px 24px;border:0;border-radius:var(--r);text-decoration:none;cursor:pointer;font-size:1rem}
+.btn:hover{background:#2ed3bc}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff;margin-left:10px}
+.btn.ghost:hover{background:#ffffff22}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card h3{font-size:1.2rem;margin-bottom:8px;color:var(--blue)}
+.card p{color:var(--muted)}
+.card .icon{font-size:2rem;display:block;margin-bottom:8px}
+a.card{text-decoration:none}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.quote{margin-top:24px;padding:18px 22px;background:#e6edfd;border-left:5px solid var(--blue);border-radius:0 var(--r) var(--r) 0;font-weight:600}
+.card ol{margin-left:22px}
+
+/* Table */
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--blue);color:#fff}
+tr:last-child td{border-bottom:0}
+
+/* Skill bars + timeline */
+.bar{margin-bottom:18px}
+.bar div:first-child{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.track{background:var(--line);border-radius:99px;height:10px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--mint));border-radius:99px}
+.timeline{border-left:3px solid var(--blue);padding-left:22px;list-style:none}
+.timeline li{margin-bottom:22px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--mint);border:3px solid var(--paper)}
+.timeline strong{display:block}
+.timeline span{color:var(--muted)}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.gallery figure{position:relative;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;display:grid;place-items:center;font-size:3.5rem;color:#fff}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery figcaption{position:absolute;inset:auto 0 0 0;padding:12px 14px;font-size:.95rem;background:linear-gradient(transparent,#000a);transform:translateY(100%);transition:transform .25s}
+.gallery figure:hover figcaption,.gallery figure:focus-within figcaption{transform:none}
+.g1{background:linear-gradient(135deg,#2f5bea,#0e1a2b)}
+.g2{background:linear-gradient(135deg,#19b5a0,#1c2b44)}
+.g3{background:linear-gradient(135deg,#7c5cff,#2f5bea)}
+.g4{background:linear-gradient(135deg,#0e1a2b,#19b5a0)}
+.g5{background:linear-gradient(135deg,#2f5bea,#19b5a0)}
+.g6{background:linear-gradient(135deg,#1c2b44,#7c5cff)}
+
+/* Form */
+form{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #b7c3d9;border-radius:8px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:3px solid #2f5bea33}
+textarea{min-height:140px;resize:vertical}
+.check{display:flex;gap:10px;align-items:center;font-weight:400;margin:16px 0}
+.check input{width:auto}
+.info p{margin-bottom:12px}
+#menu{width:auto}
+
+footer{background:var(--ink);color:#cfd8e8;text-align:center;padding:28px 6%}
+footer a{color:var(--mint)}
+
+@media(max-width:760px){
+  .burger{display:block;color:#fff;font-size:1.7rem;cursor:pointer;margin:0}
+  .nav{flex-wrap:wrap}
+  .nav ul{display:none;width:100%;flex-direction:column;margin-top:10px}
+  #menu:checked~ul{display:flex}
+  .hero,.split{grid-template-columns:1fr}
+  .hero{text-align:center;padding:50px 6%}
+  .hero p{margin-inline:auto}
+  .btn.ghost{margin:10px 0 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <a class="logo" href="#home">S<span>B</span></a>
+  <input type="checkbox" id="menu" aria-label="Toggle menu"><label class="burger" for="menu">☰</label>
+  <ul>
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<header class="hero" id="home">
+  <div>
+    <h1>Shrijit Burade</h1>
+    <h3>Engineering Student | Ambitious Learner</h3>
+    <p>I'm a first-year B.Tech student at SIT Nagpur learning to build things with code. When I'm not debugging, I'm playing chess, practising the keyboard or singing.</p>
+    <a class="btn" href="#about">Read my story</a>
+    <a class="btn ghost" href="#contact">Get in touch</a>
+  </div>
+  <div class="board" role="img" aria-label="Chessboard with a knight piece">♞</div>
+</header>
+
+<main>
+<div class="content">
+  <section>
+    <h2>What you'll find here</h2>
+    <p class="lead">Four short sections cover who I am, what I'm learning, what I enjoy and how to reach me.</p>
+    <div class="grid">
+      <a class="card" href="#about"><span class="icon">👤</span><h3>About</h3><p>My background, education and the values that guide my studies.</p></a>
+      <a class="card" href="#skills"><span class="icon">💻</span><h3>Skills</h3><p>The languages and habits I'm building, with honest progress levels.</p></a>
+      <a class="card" href="#gallery"><span class="icon">🖼️</span><h3>Gallery</h3><p>Moments from my hobbies, projects and campus life.</p></a>
+      <a class="card" href="#contact"><span class="icon">✉️</span><h3>Contact</h3><p>Send me a message about projects, study groups or collaboration.</p></a>
+    </div>
+  </section>
+  <section>
+    <h2>Currently focused on</h2>
+    <div class="split">
+      <div class="card"><h3>Learning</h3><p>C programming fundamentals, HTML and CSS, and breaking problems into small logical steps.</p></div>
+      <div class="card"><h3>Aiming for</h3><p>Strong technical and communication skills, and a B.Tech degree completed with dedication.</p></div>
+    </div>
+    <p class="quote">I am ready to face challenges and work sincerely for my dreams.</p>
+  </section>
+</div>
+
+<!-- ABOUT -->
+<div id="about">
+  <div class="page-title"><h2>About Me</h2><p>Who I am and where I'm headed.</p></div>
+  <div class="content">
+    <section>
+      <h3 class="sec">Hello, I'm Shrijit</h3>
+      <div class="card">
+        <p>I am an <i>ambitious and hardworking student</i> willing to work steadily towards my life goals. I believe discipline, consistency and learning from every experience matter for personal and professional growth.</p>
+        <br>
+        <p>I chose engineering because I enjoy understanding how things work and then making them work better. Right now I'm building my foundation: programming logic, clean web pages and clear thinking.</p>
+      </div>
+    </section>
+    <section>
+      <h3 class="sec">Education</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Name</th><th>DOB</th><th>Current Education</th><th>College</th></tr>
+          <tr><td>Shrijit Burade</td><td>21/10/2008</td><td>Pursuing B.Tech Degree</td><td>SIT Nagpur</td></tr>
+        </table>
+      </div>
+    </section>
+    <section>
+      <h3 class="sec">My journey</h3>
+      <ul class="timeline">
+        <li><strong>Started B.Tech at SIT Nagpur</strong><span>Began the engineering programme and set study routines.</span></li>
+        <li><strong>First lines of C</strong><span>Learned variables, loops and how to trace a program step by step.</span></li>
+        <li><strong>First web pages</strong><span>Built structured HTML pages and styled them with CSS, including this portfolio.</span></li>
+      </ul>
+    </section>
+    <section>
+      <h3 class="sec">My life goals</h3>
+      <div class="card">
+        <ol>
+          <li>Complete my B.Tech degree with dedication.</li>
+          <li>Develop strong technical and communication skills.</li>
+          <li>Work hard to achieve my professional goals.</li>
+          <li>Keep learning new skills and technologies.</li>
+          <li>Become a better version of myself every day.</li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<div id="skills">
+  <div class="page-title"><h2>Skills &amp; Interests</h2><p>What I'm learning and what keeps me balanced.</p></div>
+  <div class="content">
+    <section>
+      <h3 class="sec">Technical skills</h3>
+      <p class="lead">Levels show where I am today, not where I plan to stop.</p>
+      <div class="split">
+        <div class="card">
+          <div class="bar"><div><span>HTML</span><span>70%</span></div><div class="track"><div class="fill" style="width:70%"></div></div></div>
+          <div class="bar"><div><span>CSS</span><span>60%</span></div><div class="track"><div class="fill" style="width:60%"></div></div></div>
+          <div class="bar"><div><span>C Programming</span><span>55%</span></div><div class="track"><div class="fill" style="width:55%"></div></div></div>
+          <div class="bar"><div><span>Problem Solving</span><span>65%</span></div><div class="track"><div class="fill" style="width:65%"></div></div></div>
+        </div>
+        <div class="grid" style="grid-template-columns:1fr">
+          <div class="card"><h3>HTML &amp; CSS</h3><p>Semantic structure, flexbox, grid and responsive layouts.</p></div>
+          <div class="card"><h3>C Programming</h3><p>Control flow, functions, arrays and the logic behind them.</p></div>
+          <div class="card"><h3>Problem Solving</h3><p>Splitting a big problem into small, testable steps.</p></div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h3 class="sec">Hobbies</h3>
+      <div class="grid">
+        <div class="card"><span class="icon">♟</span><h3>Chess</h3><p>Trains strategic thinking, patience and concentration. Each game is practice in planning several moves ahead.</p></div>
+        <div class="card"><span class="icon">🎹</span><h3>Keyboard</h3><p>Lets me explore music and creativity, and teaches the value of steady daily practice.</p></div>
+        <div class="card"><span class="icon">🎤</span><h3>Singing</h3><p>Builds confidence and helps me express emotions, which also helps when speaking in front of a class.</p></div>
+      </div>
+    </section>
+    <section>
+      <h3 class="sec">Soft skills</h3>
+      <div class="grid">
+        <div class="card"><h3>Discipline</h3><p>Regular study blocks and finishing what I start.</p></div>
+        <div class="card"><h3>Communication</h3><p>Explaining ideas clearly, in writing and aloud.</p></div>
+        <div class="card"><h3>Adaptability</h3><p>Treating mistakes as feedback and trying again.</p></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<div id="gallery">
+  <div class="page-title"><h2>Gallery</h2><p>Hover or tap a tile to read the caption.</p></div>
+  <div class="content">
+    <section>
+      <h3 class="sec">Hobbies</h3>
+      <!-- To use real photos, replace the emoji inside a <figure> with:
+           <img src="images/your-photo.jpg" alt="Describe the photo"> -->
+      <div class="gallery">
+        <figure class="g1" tabindex="0">♟<figcaption>Chess: a tournament-style practice game</figcaption></figure>
+        <figure class="g2" tabindex="0">🎹<figcaption>Keyboard: learning a new melody</figcaption></figure>
+        <figure class="g3" tabindex="0">🎤<figcaption>Singing: an evening practice session</figcaption></figure>
+      </div>
+    </section>
+    <section>
+      <h3 class="sec">Projects &amp; campus</h3>
+      <div class="gallery">
+        <figure class="g4" tabindex="0">💻<figcaption>This portfolio, built with HTML and CSS</figcaption></figure>
+        <figure class="g5" tabindex="0">🏫<figcaption>SIT Nagpur campus</figcaption></figure>
+        <figure class="g6" tabindex="0">📚<figcaption>Study setup for C programming</figcaption></figure>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact">
+  <div class="page-title"><h2>Contact</h2><p>Questions, collaboration or a friendly chess challenge: write to me.</p></div>
+  <div class="content">
+    <section class="split">
+      <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" required autocomplete="name">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option>Project collaboration</option>
+          <option>Study group</option>
+          <option>Chess or music</option>
+          <option>Something else</option>
+        </select>
+        <label for="msg">Message</label>
+        <textarea id="msg" name="message" required></textarea>
+        <label class="check"><input type="checkbox" name="reply" required> It's okay to reply to this email address</label>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <div class="card info">
+        <h3>Details</h3>
+        <p><b>Name:</b> Shrijit Burade</p>
+        <p><b>College:</b> SIT Nagpur</p>
+        <p><b>Course:</b> B.Tech</p>
+        <p><b>Email:</b> your-email@example.com</p>
+        <p class="quote">I usually reply within two days.</p>
+      </div>
+    </section>
+  </div>
+</div>
+</main>
+
+<footer>
+  <p>© 2026 Shrijit Burade · Engineering Student, SIT Nagpur</p>
+  <p><a href="#home">Home</a> · <a href="#about">About</a> · <a href="#skills">Skills</a> · <a href="#gallery">Gallery</a> · <a href="#contact">Contact</a></p>
+</footer>
+
+<script>
+// Highlight the nav link of the section in view; close the mobile menu after a tap.
+(function(){
+  var links=document.querySelectorAll('.nav ul a');
+  var menu=document.getElementById('menu');
+  var ids=['home','about','skills','gallery','contact'];
+  function setActive(id){
+    links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+id);});
+  }
+  links.forEach(function(a){a.addEventListener('click',function(){menu.checked=false;});});
+  if(!('IntersectionObserver' in window)) return;
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting) setActive(e.target.id);});
+  },{rootMargin:'-40% 0px -55% 0px'});
+  ids.forEach(function(id){var el=document.getElementById(id); if(el) io.observe(el);});
+})();
+</script>
+</body>
+</html>
