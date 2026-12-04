@@ -16,7 +16,6 @@ Arduino, electronics, and web-development practical submissions.
 | 10 | [Soil-moisture sensor](Practical%2010) |
 | 8 | [Practical 8](practical%208) |
 
-The Arduino sketches are stored without the `.ino` suffix, as requested. Add `.ino` locally if your Arduino IDE requires it.
 
 ## Circuit references
 
